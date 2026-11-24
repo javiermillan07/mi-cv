@@ -1,0 +1,39 @@
+# Práctica 11 - Github
+## Índice
+2. Introducción a Git
+3. Enunciado
+
+## 2. Introducción a Git
+### 2.1. Sistema de Control de versiones
+
+
+## 3. Enunciado de la práctica
+### 3.1. Preparar proyecto
+* Copiamos la carpeta.
+* Abrimos `index.html` y se puede visualizar.
+
+### 3.2 Paso 1- Crear el repositorio
+1. Abrir la terminal y navegar hasta la carpeta
+
+    ```bash
+    cd~/mi-cv
+    ```
+2. Inicializar el repositorio
+
+    ```bash
+    git init
+    ```
+
+3. Configurar correo y nombre (solo una vez por ordenador)
+
+    ```bash
+    git config user.name "Nombre Apellido"
+    git config user.email "Correo electrónico"
+    ```
+
+4. Comprobar el estado del repositorio
+
+    ```bash
+    git status
+    ```
+
