@@ -12,7 +12,7 @@
 * Copiamos la carpeta.
 * Abrimos `index.html` y se puede visualizar.
 
-### 3.2 Paso 1- Crear el repositorio
+### 3.2. Paso 1- Crear el repositorio
 1. Abrir la terminal y navegar hasta la carpeta
 
     ```bash
@@ -50,4 +50,13 @@
     Ahora debería aparecer la imagen como untracked. 
     
     Sube la imagen y recarga `index.html` y aparecerá la imagen.
+
+
+### 3.3. Paso 2- Personalizar CV y registrar cambios
+
+Modificar la plantilla con los datos
+* Nombre
+* Bio
+* Correo
+* Opcional, secciones de formación y habilidades.
 
