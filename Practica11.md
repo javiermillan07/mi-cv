@@ -37,3 +37,17 @@
     git status
     ```
 
+    Aparecen los archivos como untracked porque aún no forman parte del historial.
+
+5. Descargar imagen de `uifaces.co` y guardarla como `img/profile.jpg`.
+
+6. Volver a ejecutar
+
+    ```bash
+    git status
+    ```
+
+    Ahora debería aparecer la imagen como untracked. 
+    
+    Sube la imagen y recarga `index.html` y aparecerá la imagen.
+
