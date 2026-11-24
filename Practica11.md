@@ -53,10 +53,54 @@
 
 
 ### 3.3. Paso 2- Personalizar CV y registrar cambios
-
 Modificar la plantilla con los datos
 * Nombre
 * Bio
 * Correo
 * Opcional, secciones de formación y habilidades.
 
+Hacer lo siguiente para subir los archivos (hazlo tantas veces como archivos subas y modifiques).
+```bash
+git add .
+git commit -m "Cambios"
+```
+
+Puedes hacer los siguiente para ver el estado y los archivos que hay:
+```bash
+git status
+git log
+```
+
+
+### 3.4. Checkpoint 1
+Mostrárselo al profesor
+
+
+### 3.5. Paso 3- Crear una rama para la funcionalidad experimental
+1. Comprobar que estás en main/master
+
+    ```bash
+    git branch
+    ```
+
+2. Crear y cambiar a la rama feature/contacto
+
+    ```bash
+    git branch feature/contacto
+    git checkout feature/contacto
+    ```
+    o también
+
+    ```bash
+    git checkout -b feature/contacto
+    ```
+
+### 3.6. Paso 4- Implementar botón Contáctame
+* Elimina el párrafo con el enlace de correo visible.
+* Añade un botón "Contáctame". Ejemplo:
+
+    ```html
+    <a class="btn-contact" href="mailto:millan.180538@e.unavarra.es">
+        Contactame
+    </a >
+    ```
