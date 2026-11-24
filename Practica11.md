@@ -123,3 +123,31 @@ Luego, se suben los datos.
     ```
 
     feature/contacto tiene un commit que main no tiene.
+
+
+### 3.8. Paso 6- Integrar la funcionalidad 
+Si el botón funciona, integras los cambios en el main
+
+1. Comprobar que estamos en el main/master:
+
+    ```bash
+    git checkout master
+    ```
+
+2. Fusionar las ramas:
+
+    ```bach
+    git merge feature/contacto
+    ```
+
+3. Al abrir `index.html` ahora debería aparecer el botón.
+
+4. Consulta el historial final:
+
+    ```bash
+    git log --oneline --graph --all
+    ```
+
+
+### 3.9. Checkpoint 2
+Mostrárselo al profesor.
