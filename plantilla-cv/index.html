@@ -3,56 +3,135 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi CV — Plantilla</title>
+  <meta name="description" content="CV de Javier Millán López, estudiante de Ingeniería Informática en la UPNA.">
+  <title>Javier Millán López — Curriculum Vitae</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
-  <main class="cv">
-    <header class="cv-header">
-      <img
-        class="cv-photo"
-        src="img/profile.jpg"
-        alt="Foto de perfil"
-        width="140"
-        height="140"
-      >
-      <div class="cv-intro">
-        <h1>Javier Millán López</h1>
-        <p class="cv-role">Estudiante de Ingeniería Informática · UPNA</p>
-        <p class="cv-bio">
-          19 años, aficionado de la electrónica y la música.
-        </p>
-        <p class="cv-email">
-          <a href="mailto:tu.usuario@e.unavarra.es">millan.180538@e.unavarra.es</a>
-        </p>
-        <a class="btn-contact" href="mailto:millan.180538@e.unavarra.es">
-          Contactame
-        </a >
+  <div class="page-shell">
+    <aside class="sidebar">
+      <div class="portrait-wrap">
+        <img class="cv-photo" src="img/profile.jpg" alt="Retrato de Javier Millán López" width="180" height="180">
+        <span class="status-dot" aria-label="Disponible para colaborar"></span>
       </div>
-    </header>
 
-    <section class="cv-section">
-      <h2>Formación</h2>
-      <ul>
-        <li>
-          <strong>Grado en Ingeniería Informática</strong> Universidad Pública
-          de Navarra (UPNA)
-          <strong>Curso de especialización de Sistemas Aéreos No Tripulados</strong> Universidad Pública
-          de Navarra (UPNA)
-          <strong>Enseñanzas profesionales de flauta</strong> Conservatorio Profesional de Música Pablo Sarasate (CPMS)
-        </li>
-      </ul>
-    </section>
+      <div class="identity">
+        <p class="eyebrow">Curriculum Vitae</p>
+        <h1>Javier<br><span>Millán López</span></h1>
+        <p class="cv-role">Estudiante de Ingeniería Informática</p>
+      </div>
 
-    <section class="cv-section">
-      <h2>Habilidades</h2>
-      <ul>
-        <li>HTML y CSS</li>
-        <li>Git (control de versiones)</li>
-        <li>Programación (python, c, javascript)</li>
-        <li>Dominio de Markdown</li>
-      </ul>
-    </section>
-  </main>
+      <div class="sidebar-section">
+        <h2>Contacto</h2>
+        <a class="contact-link" href="mailto:millan.180538@e.unavarra.es">
+          <span class="contact-icon" aria-hidden="true">@</span>
+          <span>millan.180538@e.unavarra.es</span>
+        </a>
+        <p class="contact-link">
+          <span class="contact-icon" aria-hidden="true">⌖</span>
+          <span>Pamplona, Navarra</span>
+        </p>
+      </div>
+
+      <div class="sidebar-section">
+        <h2>Idiomas</h2>
+        <div class="language"><span>Español</span><strong>Nativo</strong></div>
+        <div class="language"><span>Inglés</span><strong>Nivel C1</strong></div>
+      </div>
+
+      <a class="btn-contact" href="mailto:millan.180538@e.unavarra.es">
+        <span>Iniciar contacto</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </aside>
+
+    <main class="content">
+      <section class="intro-section">
+        <p class="section-kicker">Perfil</p>
+        <p class="cv-bio">
+          Soy una persona curiosa y metódica, con interés en la tecnología, la electrónica
+          y la música. Me motiva aprender haciendo, resolver problemas y desarrollar
+          proyectos que conviertan ideas en soluciones útiles.
+        </p>
+      </section>
+
+      <section class="cv-section">
+        <div class="section-heading">
+          <p class="section-kicker">Trayectoria</p>
+          <h2>Formación</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">Actualidad</div>
+            <div class="timeline-card">
+              <h3>Grado en Ingeniería Informática</h3>
+              <p class="institution">Universidad Pública de Navarra · UPNA</p>
+              <p>Formación en bases de programación, sistemas y desarrollo tecnológico.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">Especialización</div>
+            <div class="timeline-card">
+              <h3>Sistemas Aéreos No Tripulados</h3>
+              <p class="institution">Curso de especialización · UPNA</p>
+              <p>Aplicación de conocimientos tecnológicos a sistemas aéreos no tripulados.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">Conservatorio</div>
+            <div class="timeline-card">
+              <h3>Enseñanzas profesionales de flauta</h3>
+              <p class="institution">Conservatorio Profesional de Música Pablo Sarasate</p>
+              <p>Formación musical centrada en la disciplina, la interpretación y el trabajo constante.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="cv-section skills-section">
+        <div class="section-heading">
+          <p class="section-kicker">Herramientas</p>
+          <h2>Competencias técnicas</h2>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card">
+            <span class="skill-number">01</span>
+            <h3>Desarrollo web</h3>
+            <p>HTML5, CSS3 y conceptos de diseño responsive.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">02</span>
+            <h3>Programación</h3>
+            <p>Python, C y JavaScript.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">03</span>
+            <h3>Herramientas</h3>
+            <p>Git, GitHub y Markdown.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">04</span>
+            <h3>Intereses</h3>
+            <p>Electrónica, tecnología y música.</p>
+          </article>
+        </div>
+      </section>
+
+      <footer class="cv-footer">
+        <p>Disponible para aprender, colaborar y asumir nuevos retos.</p>
+        <span>JML · 2026</span>
+      </footer>
+    </main>
+  </div>
 </body>
 </html>
