@@ -104,3 +104,22 @@ Mostrárselo al profesor
         Contactame
     </a >
     ```
+
+Luego, se suben los datos.
+
+
+### 3.7. Paso 5- Volver a main y comprobar aislamiento
+1. Cambia a main
+    ```bash
+    git checkout main
+    ```
+
+2. Al abrir `index.html` no debería aparecer el botón ya que main no ha adaptado los cambios de la prueba.
+
+3. Consultar historial con gráfico de ramas:
+
+    ```bash
+    git log --oneline --graph --all
+    ```
+
+    feature/contacto tiene un commit que main no tiene.
